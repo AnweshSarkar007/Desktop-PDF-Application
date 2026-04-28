@@ -1,0 +1,6 @@
+PyQt6
+Pillow
+weasyprint
+pdfkit
+pandas
+pypdf

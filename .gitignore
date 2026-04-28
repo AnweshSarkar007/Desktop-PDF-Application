@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+
+*.pdf
+*_temp.html
+*_pdf_font.css
+
+.env
+.DS_Store
